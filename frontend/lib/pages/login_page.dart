@@ -406,26 +406,24 @@ class _LoginPageState extends State<LoginPage> {
                           ),
                         ),
                       ),
-                      const SizedBox(height: 16),
+                      const SizedBox(height: 12),
                       Container(
-                        width: 72,
-                        height: 72,
+                        width: 108,
+                        height: 108,
                         decoration: BoxDecoration(
-                          gradient: AppTheme.emeraldGradient,
-                          borderRadius: BorderRadius.circular(20),
+                          borderRadius: BorderRadius.circular(24),
                           boxShadow: [
                             BoxShadow(
-                              color: AppTheme.primary.withValues(alpha: 0.35),
-                              blurRadius: 20,
+                              color: AppTheme.primary.withValues(alpha: 0.25),
+                              blurRadius: 22,
                               offset: const Offset(0, 8),
                             ),
                           ],
                         ),
-                        alignment: Alignment.center,
-                        child: const Icon(
-                          Icons.menu_book_rounded,
-                          color: Colors.white,
-                          size: 36,
+                        clipBehavior: Clip.antiAlias,
+                        child: Image.asset(
+                          'assets/images/logo.jpeg',
+                          fit: BoxFit.cover,
                         ),
                       ),
                       const SizedBox(height: 20),

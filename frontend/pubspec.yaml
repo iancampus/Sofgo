@@ -1,5 +1,5 @@
 name: sofgo
-description: "A new Flutter project."
+description: "Sofgo - Sound from God"
 publish_to: 'none'
 version: 0.1.0+1
 
@@ -21,6 +21,30 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.8
 
 flutter:
   uses-material-design: true
+  assets:
+    - assets/images/
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/logo.jpeg"
+  adaptive_icon_background: "#16272D"
+  adaptive_icon_foreground: "assets/images/logo.jpeg"
+  web:
+    generate: true
+    image_path: "assets/images/logo.jpeg"
+    background_color: "#16272D"
+    theme_color: "#1DB954"
+
+flutter_native_splash:
+  color: "#16272D"
+  image: "assets/images/logo.jpeg"
+  android_12:
+    color: "#16272D"
+    image: "assets/images/logo.jpeg"
+  web: true
